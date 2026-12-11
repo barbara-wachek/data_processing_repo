@@ -1,10 +1,9 @@
 import pandas as pd
 
 # wczytanie pliku
-df = pd.read_csv(
-    "data/AUDYCJE_PBL_202606.csv",
+df = pd.read_excel(
+    "data/Audycje radiowe i telewizyjne PBL (Oracle, 2026-06-16).xlsx",
     dtype=str,
-    encoding="utf-8"
 )
 
 
@@ -46,7 +45,7 @@ for opis in braki["ZA_OPIS_ADAPT_DZIELA"].dropna().head(50):
 
 # zapis wyniku
 df.to_csv(
-    "data/AUDYCJE_PBL_202606_z_programem.csv",
+    "data/AUDYCJE_PBL_20260622_z_programem.csv",
     index=False,
     encoding="utf-8"
 )
